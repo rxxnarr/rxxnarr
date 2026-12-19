@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/night-drive.svg" width="480" alt="Pixel-art black sports car driving through a midnight city">
+</p>
+
 # Hey, I'm Raonar 👋
 
 **I turn ideas into products, problems into solutions, and plans into action.**
